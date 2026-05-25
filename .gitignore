@@ -1,0 +1,29 @@
+# Model files
+*.gguf
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.venv/
+*.egg
+
+# ChromaDB / memory store
+memory/
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
